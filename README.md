@@ -15,29 +15,25 @@ This project explores patterns in student mental stress and coping mechanisms us
 
 ## 📂 Repository Structure
 
-```{text}
-student-stress-visualisation/
+```text
+student-stress-visualisation-and-analysis/
 ├── data/
 │   └── Student_Mental_Stress_and_Coping_Mechanisms.csv
-├── R/
-│   └── exploration.R                # R script for data cleaning and visualisation
-├── images/
-│   ├── graphic1.png
-│   ├── graphic2.png
-│   ├── graphic3.png
-│   ├── graphic4.png
-│   ├── graphic5.png
-│   └── graphic6.png                 # Exported output plots
+├── scripts/
+│   ├── scripts.Rproj                # RStudio project
+│   └── visual analysis.Rmd          # Data cleaning, feature engineering and all plots
 ├── README.md
 └── .gitignore
 ```
+
+Exported plots are left out of the repository on purpose. Knit `scripts/visual analysis.Rmd` in RStudio to create them.
 
 ---
 
 ## 📊 Tools & Packages
 
 - **R** for data cleaning and plotting
-- **tidyverse**, **ggplot2**, **dplyr**, **readr**, **corrplot** for analysis
+- **tidyverse** (including **ggplot2**, **dplyr** and **readr**), **scales**, **janitor** for analysis
 - RMarkdown for report generation
 
 ---
